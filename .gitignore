@@ -1,0 +1,35 @@
+# Node modules
+node_modules/
+
+# Environment variables (ÇOK KRİTİK)
+.env
+.env.*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Uploads (opsiyonel ama genelde ignore edilir)
+uploads/
+
+# Build files
+dist/
+build/
+
+# Coverage
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/
